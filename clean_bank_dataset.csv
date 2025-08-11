@@ -1,0 +1,201 @@
+CustomerID,Age,Gender,Account_Balance,Credit_Score,Loan_Amount,Loan_Status,Account_Type,Tenure_Years,Branch
+1,56,Female,18168.93,308,5464.05,Rejected,Business,23,Houston
+2,69,Female,8970.69,373,7551.26,Approved,Checking,2,Miami
+3,46,Male,7326.53,791,10355.92,Approved,Business,11,Miami
+4,32,Male,13079.52,552,589.68,Approved,Checking,27,New York
+5,60,Female,13544.02,529,11991.16,Rejected,Business,12,Los Angeles
+6,25,Male,17351.27,818,9418.51,Approved,Business,1,Miami
+7,38,Male,4988.61,473,1226.39,Approved,Business,2,Miami
+8,56,Male,10234.27,467,13103.68,Rejected,Savings,4,Chicago
+9,36,Female,11654.08,469,13813.09,Rejected,Savings,10,Los Angeles
+10,40,Female,15486.8,692,916.17,Rejected,Checking,7,Chicago
+11,28,Female,1350.27,493,4153.16,Rejected,Checking,25,Los Angeles
+12,28,Male,19893.73,816,12093.02,Approved,Savings,22,Chicago
+13,41,Male,9663.92,328,11223.9,Approved,Checking,22,Miami
+14,53,Female,5951.43,464,2767.82,Approved,Savings,11,Miami
+15,57,Female,17728.13,721,3140.24,Approved,Business,6,New York
+16,41,Female,15080.52,638,5557.08,Rejected,Checking,14,Chicago
+17,20,Female,19084.9,795,7267.84,Approved,Checking,23,Houston
+18,39,Male,6949.63,664,9273.82,Approved,Savings,16,New York
+19,19,Female,11278.92,641,5533.7,Rejected,Checking,3,Chicago
+20,41,Male,11659.7,799,6938.02,Approved,Checking,28,Chicago
+21,61,Female,19616.47,810,11212.06,Approved,Business,21,New York
+22,47,Male,1969.25,626,550.25,Approved,Checking,24,Miami
+23,55,Female,6461.09,516,3786.55,Approved,Business,12,Chicago
+24,19,Female,4222.77,600,10700.24,Approved,Savings,17,Miami
+25,38,Female,5735.26,431,13428.1,Approved,Checking,0,New York
+26,50,Female,9962.96,369,7675.16,Rejected,Business,15,Miami
+27,29,Male,7767.39,551,7981.7,Rejected,Savings,12,Los Angeles
+28,39,Female,8196.48,714,1607.58,Approved,Checking,9,Houston
+29,61,Male,16962.16,744,6711.19,Approved,Savings,11,Chicago
+30,42,Male,18635.33,481,7989.26,Rejected,Checking,29,Houston
+31,66,Male,1873.11,466,3637.06,Approved,Savings,1,Miami
+32,44,Male,4573.91,390,4038.65,Approved,Savings,22,Chicago
+33,59,Female,13587.3,830,5659.26,Approved,Business,2,Miami
+34,45,Male,7493.61,338,301.07,Rejected,Savings,9,Los Angeles
+35,33,Male,5456.19,425,4831.19,Approved,Checking,1,New York
+36,32,Male,6258.17,750,3171.72,Rejected,Checking,29,Chicago
+37,64,Female,6789.74,472,4912.46,Approved,Business,26,Los Angeles
+38,68,Female,17049.06,519,1796.43,Rejected,Checking,22,Los Angeles
+39,61,Female,3164.12,357,13357.91,Rejected,Checking,12,Chicago
+40,69,Female,14323.76,775,8903.89,Approved,Checking,12,Miami
+41,20,Male,11279.99,755,10186.53,Rejected,Savings,17,Los Angeles
+42,54,Male,6281.95,660,11837.57,Approved,Savings,2,Houston
+43,68,Female,8685.73,300,7476.63,Rejected,Checking,26,Los Angeles
+44,24,Male,5496.04,686,1303.8,Approved,Business,6,Miami
+45,38,Male,12424.52,647,8056.6,Approved,Savings,13,Miami
+46,26,Male,2091.09,489,8802.62,Rejected,Business,19,Houston
+47,56,Female,601.1,804,11181.59,Approved,Checking,28,Los Angeles
+48,35,Female,12743.94,490,6474.89,Approved,Checking,29,Miami
+49,21,Male,4288.34,807,1913.7,Rejected,Savings,16,Chicago
+50,42,Female,1883.35,668,4256.64,Approved,Checking,28,New York
+51,31,Female,8237.28,708,5446.23,Approved,Savings,29,New York
+52,67,Female,1489.99,416,9688.76,Rejected,Checking,20,New York
+53,26,Female,17789.03,433,8561.67,Rejected,Checking,11,Los Angeles
+54,43,Female,1038.53,357,5341.45,Approved,Savings,24,Houston
+55,19,Male,11787.87,472,14797.73,Approved,Savings,15,Miami
+56,37,Female,9050.25,448,9086.62,Rejected,Savings,23,Chicago
+57,45,Male,13604.51,379,3558.4,Rejected,Checking,11,Chicago
+58,64,Male,6898.98,512,1526.74,Approved,Checking,14,Los Angeles
+59,24,Female,3523.31,502,2292.89,Rejected,Business,24,New York
+60,61,Male,19645.9,528,3689.37,Approved,Savings,9,Los Angeles
+61,25,Male,16859.2,526,2410.22,Approved,Checking,29,Houston
+62,64,Male,17277.89,831,2798.51,Approved,Checking,24,Houston
+63,52,Female,5379.9,740,4276.43,Approved,Savings,6,Miami
+64,31,Female,1257.28,701,2600.6,Approved,Business,19,Miami
+65,34,Male,6413.68,346,13451.48,Rejected,Savings,4,Houston
+66,53,Female,10973.11,532,1203.51,Rejected,Business,0,Houston
+67,67,Female,6869.7,604,7867.67,Rejected,Checking,29,Houston
+68,57,Female,16643.45,825,6155.95,Rejected,Business,16,Los Angeles
+69,21,Female,5795.09,442,14735.68,Approved,Checking,2,Houston
+70,19,Male,19322.41,714,1680.58,Approved,Savings,12,Chicago
+71,23,Male,9416.67,812,5967.83,Approved,Savings,13,New York
+72,59,Female,16919.45,672,14542.06,Approved,Savings,23,Houston
+73,21,Female,4290.41,558,12982.61,Rejected,Business,29,New York
+74,46,Male,8521.4,770,12256.08,Approved,Checking,17,Los Angeles
+75,35,Male,14140.49,311,3868.54,Approved,Savings,3,New York
+76,43,Female,3197.89,629,2563.31,Rejected,Savings,17,Los Angeles
+77,61,Male,3088.54,657,10029.65,Rejected,Checking,29,Chicago
+78,51,Female,19405.97,707,13940.64,Rejected,Savings,4,Los Angeles
+79,27,Female,14434.6,672,8351.44,Rejected,Checking,24,Los Angeles
+80,53,Male,1300.82,307,8574.19,Approved,Checking,15,Miami
+81,31,Male,8277.01,421,4199.69,Approved,Checking,0,Houston
+82,48,Female,8953.65,647,11542.39,Rejected,Checking,20,Houston
+83,65,Female,15008.83,389,2805.66,Approved,Checking,13,Chicago
+84,32,Male,5391.78,615,4855.19,Approved,Business,14,Chicago
+85,25,Female,4094.51,477,6381.55,Approved,Savings,8,Houston
+86,31,Male,2077.02,839,7614.16,Rejected,Business,14,Miami
+87,40,Female,8852.13,340,3636.15,Approved,Savings,16,Houston
+88,57,Male,13925.75,801,1722.55,Rejected,Business,24,Miami
+89,38,Male,1634.78,444,9159.3,Approved,Checking,23,Chicago
+90,33,Male,18346.67,500,4329.46,Approved,Savings,3,New York
+91,62,Female,9125.87,760,8718.57,Approved,Savings,11,Chicago
+92,35,Female,5175.85,846,2315.44,Rejected,Business,26,Chicago
+93,64,Male,2330.53,552,7217.1,Approved,Business,25,Los Angeles
+94,41,Female,4065.89,689,7988.84,Rejected,Savings,4,Los Angeles
+95,43,Male,18724.97,555,777.35,Rejected,Business,28,Los Angeles
+96,42,Male,12946.28,749,5049.06,Rejected,Business,4,Los Angeles
+97,62,Female,10575.58,309,2016.22,Approved,Business,10,Miami
+98,58,Female,13313.67,541,950.62,Approved,Checking,27,Houston
+99,46,Male,8995.62,550,14849.4,Approved,Checking,5,New York
+100,32,Female,14735.77,304,4835.31,Approved,Business,6,Chicago
+101,62,Female,1430.46,418,12148.12,Rejected,Business,23,Miami
+102,18,Male,11537.73,673,3819.61,Rejected,Checking,13,New York
+103,42,Male,3593.61,364,10222.54,Rejected,Checking,23,Miami
+104,24,Female,2843.21,445,11403.42,Approved,Savings,10,Miami
+105,26,Male,7166.65,523,8934.58,Rejected,Savings,29,Chicago
+106,41,Male,2290.08,538,7073.64,Approved,Checking,12,Houston
+107,18,Female,2336.06,476,6177.61,Rejected,Business,1,Los Angeles
+108,61,Male,6572.56,581,5233.02,Approved,Business,24,Houston
+109,25,Male,19600.46,362,13942.94,Approved,Business,6,Chicago
+110,41,Female,3918.94,516,12459.29,Rejected,Business,19,Chicago
+111,28,Female,834.64,760,14475.4,Rejected,Savings,3,Chicago
+112,68,Male,15385.61,404,1864.46,Rejected,Checking,26,New York
+113,34,Male,16234.8,398,10963.01,Rejected,Business,7,Houston
+114,25,Female,7252.93,810,14075.11,Approved,Savings,19,Houston
+115,52,Female,9561.14,684,2718.5,Rejected,Business,28,Miami
+116,52,Female,13170.59,704,997.44,Rejected,Checking,21,Miami
+117,50,Female,1437.15,817,11116.81,Rejected,Savings,20,Miami
+118,22,Male,19008.34,775,8617.1,Approved,Checking,18,Chicago
+119,59,Female,17790.27,736,12627.43,Approved,Checking,12,Houston
+120,56,Female,5587.43,322,2096.59,Rejected,Savings,13,Chicago
+121,58,Male,798.44,757,11929.01,Approved,Savings,9,New York
+122,45,Female,18702.01,382,3024.41,Rejected,Savings,10,Miami
+123,24,Male,10270.28,444,2454.84,Approved,Savings,1,Chicago
+124,26,Female,11017.86,384,2463.99,Approved,Savings,24,Chicago
+125,25,Female,13837.29,377,12218.62,Approved,Savings,25,New York
+126,29,Female,12509.1,756,9977.96,Approved,Savings,8,Los Angeles
+127,51,Male,18905.89,300,7845.98,Rejected,Business,16,Houston
+128,50,Male,18912.91,350,5382.46,Rejected,Checking,25,Los Angeles
+129,65,Female,17410.38,745,13158.01,Rejected,Savings,2,Miami
+130,40,Male,12909.87,748,5886.68,Approved,Business,23,Chicago
+131,41,Male,16118.51,787,12248.99,Rejected,Business,5,New York
+132,54,Male,13704.78,333,6587.02,Rejected,Business,4,New York
+133,52,Male,11680.66,647,5654.17,Rejected,Checking,4,Houston
+134,61,Male,3005.76,394,6940.2,Approved,Savings,21,Los Angeles
+135,57,Male,16318.48,371,4520.67,Approved,Business,14,Houston
+136,39,Female,16502.47,453,11214.14,Approved,Checking,22,Chicago
+137,44,Female,12705.82,549,7540.81,Rejected,Checking,16,Houston
+138,52,Male,16498.32,737,3483.19,Rejected,Checking,8,New York
+139,18,Female,13203.95,417,13493.62,Rejected,Business,2,New York
+140,52,Female,4530.35,605,5758.37,Approved,Savings,19,Miami
+141,54,Female,5842.24,567,8153.29,Approved,Business,25,Miami
+142,64,Female,4684.49,353,13597.08,Rejected,Business,16,Chicago
+143,31,Male,7856.55,535,9363.57,Approved,Savings,28,Los Angeles
+144,20,Female,1259.78,688,1753.47,Approved,Savings,26,Houston
+145,18,Female,12555.95,700,14097.48,Approved,Savings,9,Chicago
+146,22,Male,7062.81,602,9415.62,Approved,Checking,2,Miami
+147,43,Male,13286.59,506,5023.58,Rejected,Savings,17,Houston
+148,31,Female,8015.23,528,2089.08,Approved,Business,17,Miami
+149,56,Female,13791.47,374,11910.38,Approved,Savings,29,Houston
+150,44,Female,7142.18,734,9301.09,Approved,Business,16,Los Angeles
+151,26,Female,5583.54,402,8001.92,Approved,Checking,23,Chicago
+152,32,Female,10172.73,721,13408.39,Rejected,Business,2,Houston
+153,32,Female,14011.36,605,11828.96,Rejected,Business,2,New York
+154,43,Male,7292.56,397,2275.12,Approved,Savings,5,New York
+155,59,Female,18764.64,634,4675.83,Approved,Savings,12,Houston
+156,30,Female,1264.13,734,3727.34,Approved,Business,23,Houston
+157,68,Male,8649.95,746,11159.19,Approved,Savings,28,Houston
+158,49,Male,19367.82,607,502.99,Approved,Checking,14,New York
+159,56,Male,11185.45,548,8548.35,Approved,Checking,24,New York
+160,66,Male,8757.68,465,11436.88,Rejected,Savings,8,Houston
+161,69,Female,11586.15,780,13151.48,Approved,Checking,3,Miami
+162,49,Female,11730.53,634,5131.23,Rejected,Savings,13,Miami
+163,21,Female,14767.13,841,12318.86,Rejected,Business,4,Los Angeles
+164,47,Female,2989.95,405,1659.48,Approved,Business,1,Chicago
+165,54,Female,5375.32,380,12696.78,Rejected,Checking,10,Miami
+166,40,Female,11820.61,432,1912.33,Rejected,Savings,8,New York
+167,56,Male,17408.77,437,5959.31,Rejected,Savings,23,Miami
+168,62,Female,11456.4,483,11959.43,Rejected,Checking,2,Los Angeles
+169,32,Male,5152.64,700,2248.76,Rejected,Business,26,Los Angeles
+170,60,Male,13756.97,629,3438.77,Rejected,Checking,27,Chicago
+171,46,Female,14928.22,807,10833.79,Approved,Business,28,Miami
+172,53,Male,5145.6,368,10800.55,Rejected,Savings,8,New York
+173,30,Female,7865.71,845,9617.21,Rejected,Business,2,New York
+174,49,Male,10919.39,352,10409.23,Rejected,Checking,24,Houston
+175,24,Female,10182.94,749,8140.87,Approved,Savings,1,New York
+176,68,Male,8097.55,504,3776.99,Rejected,Checking,11,Chicago
+177,39,Female,6303.89,425,5185.44,Approved,Checking,9,Chicago
+178,45,Female,2449.71,342,2723.97,Rejected,Business,8,New York
+179,19,Female,1542.96,410,13626.76,Approved,Checking,14,New York
+180,59,Female,19191.56,482,8750.88,Approved,Business,7,Houston
+181,62,Female,17019.29,394,6012.77,Rejected,Savings,24,New York
+182,23,Male,7420.65,673,6930.09,Rejected,Business,4,Houston
+183,45,Male,19157.62,819,14209.25,Approved,Savings,10,Houston
+184,45,Male,13697.01,659,2300.27,Rejected,Business,26,New York
+185,61,Female,9909.16,580,8793.45,Approved,Checking,1,Los Angeles
+186,61,Male,10114.0,494,7588.33,Approved,Business,23,Los Angeles
+187,37,Female,2124.05,494,9171.81,Approved,Business,27,Houston
+188,47,Female,2288.23,392,271.65,Approved,Savings,14,New York
+189,28,Male,12247.6,360,13081.86,Approved,Checking,5,Los Angeles
+190,45,Male,11297.21,350,13981.77,Rejected,Business,7,New York
+191,42,Female,4648.19,702,8477.0,Approved,Checking,26,New York
+192,56,Male,18950.79,304,10449.76,Approved,Business,4,New York
+193,50,Female,15735.27,765,13837.49,Rejected,Business,15,Miami
+194,18,Female,2712.56,833,10608.58,Approved,Checking,25,New York
+195,44,Female,18653.12,704,2288.09,Rejected,Business,17,Miami
+196,69,Female,19497.84,812,8644.33,Rejected,Checking,5,Houston
+197,30,Female,19920.66,532,9100.73,Rejected,Business,4,Los Angeles
+198,58,Male,1589.49,823,6361.96,Approved,Savings,27,Los Angeles
+199,20,Male,14872.19,645,11046.66,Approved,Checking,15,Los Angeles
+200,56,Female,11145.36,345,14015.51,Approved,Business,12,Los Angeles
